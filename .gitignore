@@ -1,0 +1,6 @@
+*.asv
+*.fig
+*.log
+*.tmp
+data/output/*
+!data/output/.gitkeep
